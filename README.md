@@ -41,9 +41,9 @@ The objective was to make enterprise data interaction more accessible through na
 
 ## System Architecture
 
-The following diagram represents a high-level reconstruction of the platform based on the documented implementation components.
-
-See [System Architecture](diagrams/system-architecture.md).
+- [System Architecture](diagrams/system-architecture.md)
+- [Natural Language-to-SQL Workflow](diagrams/nl2sql-workflow.md)
+- [SQL Validation and Security Architecture](diagrams/validation-security.md)
 
 ## Agent Orchestration
 
